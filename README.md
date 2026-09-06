@@ -249,28 +249,6 @@ Tailwind CSS is used to create the responsive user interface.
 
 ---
 
-## 📸 Screenshots
-
-### Dashboard
-
-```md
-![Dashboard](./screenshots/dashboard.png)
-```
-
-### Add Expense
-
-```md
-![Add Expense](./screenshots/add-expense.png)
-```
-
-### Expense List
-
-```md
-![Expense List](./screenshots/expenses.png)
-```
-
----
-
 ## 📚 What I Learned
 
 Through this project, I gained practical experience in:
